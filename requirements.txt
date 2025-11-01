@@ -1,0 +1,9 @@
+numpy
+pandas
+pyyaml
+scikit-learn
+scipy
+pytest
+fastapi
+uvicorn
+python-multipart
